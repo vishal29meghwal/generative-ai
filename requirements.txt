@@ -17,3 +17,5 @@ fastapi
 uvicorn
 
 requests
+
+streamlit
